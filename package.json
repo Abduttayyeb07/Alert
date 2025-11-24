@@ -1,0 +1,21 @@
+{
+  "name": "notify-alerts",
+  "version": "1.0.0",
+  "main": "dist/ws-ratio.js",
+  "license": "MIT",
+  "scripts": {
+    "dev": "ts-node src/ws-ratio.ts",
+    "build": "tsc",
+    "start": "node dist/ws-ratio.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "@types/ws": "^8.5.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
